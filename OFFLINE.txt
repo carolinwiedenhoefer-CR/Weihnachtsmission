@@ -1,0 +1,3 @@
+Hamburg Weihnachtsjagd V3
+Diese PWA enthaelt keine externen Bildlinks oder sonstige externe URLs.
+Die vorhandenen App-Icons liegen lokal im ZIP. Die Landmarken-Raetsel und Hinweise sind im index.html eingebettet.
